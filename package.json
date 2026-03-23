@@ -1,0 +1,18 @@
+{
+  "name": "org-pulse",
+  "version": "0.1.0",
+  "description": "Unified engineering dashboard — aggregates upstream open-source and internal delivery metrics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "build": "cd backend && npm run build",
+    "typecheck": "cd backend && npm run typecheck",
+    "install:all": "cd backend && npm install"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Dipanshu Gupta",
+  "license": "Apache-2.0"
+}
